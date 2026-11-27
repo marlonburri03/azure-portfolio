@@ -79,9 +79,9 @@ graph TD
 
 Reference implementations in this repository, one folder per topic. They show patterns and code structure and are not deployed environments; values such as subscription IDs and address ranges are examples.
 
-| Folder | Description |
+| Project | Description |
 |---|---|
-| [`azure-landing-zone-terraform`](azure-landing-zone-terraform/) | Enterprise-scale landing zone — management groups, policy assignments, and connectivity |
+| [`azure-landing-zone`](https://github.com/marlonburri03/azure-landing-zone) | Hub-and-spoke landing zone in its own repository — management groups, policy, hub network, monitoring and subscription vending |
 | [`aks-production-cluster`](aks-production-cluster/) | Production AKS with private API server, Workload Identity, and Azure CNI Overlay |
 | [`azure-devops-cicd-pipelines`](azure-devops-cicd-pipelines/) | Multi-stage YAML pipelines with environment approvals and template libraries |
 | [`azure-serverless-event-pipeline`](azure-serverless-event-pipeline/) | Event-driven architecture — Event Grid, Functions, Service Bus, Cosmos DB |
