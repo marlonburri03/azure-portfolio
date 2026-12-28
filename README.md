@@ -73,7 +73,7 @@ graph TD
 ## Current focus
 
 - **Azure landing zones and enterprise-scale architecture**: multi-subscription topologies with policy-driven governance
-- **AKS and cloud-native workloads**: hardened clusters, service mesh, GitOps delivery with Flux
+- **AKS and cloud-native workloads**: hardened clusters with Terraform and Helm, private endpoints and Key Vault integration
 - **DevSecOps and Zero Trust on Azure**: identity-centric security, private endpoints, shift-left scanning in CI/CD
 
 ## Getting started
